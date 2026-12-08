@@ -1,0 +1,13 @@
+{
+  "title": "Ibadan Hub — Office Hours",
+  "location": "12 Ring Road, Ibadan",
+  "days": [
+    { "day": "Monday",    "open": "08:00", "close": "18:00" },
+    { "day": "Tuesday",   "open": "08:00", "close": "18:00" },
+    { "day": "Wednesday", "open": "08:00", "close": "18:00" },
+    { "day": "Thursday",  "open": "08:00", "close": "18:00" },
+    { "day": "Friday",    "open": "08:00", "close": "17:60" },
+    { "day": "Saturday",  "open": "10:00", "close": "14:00" },
+    { "day": "Sunday",    "closed": true }
+  ]
+}

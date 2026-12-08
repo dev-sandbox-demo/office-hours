@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; background: #f6f4ef; color: #1d1d1b; margin: 0; }
+main { max-width: 34rem; margin: 3rem auto; padding: 0 1.25rem; }
+h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+.where { color: #5b5b57; margin-top: 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; }
+th, td { text-align: left; padding: 0.6rem 0.4rem; border-bottom: 1px solid #ddd8cc; }
+td.closed { color: #a23b2a; }
+.updated { font-size: 0.8rem; color: #8a877f; margin-top: 2rem; }

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <link rel="stylesheet" href="{{BASE_URL}}style.css">
+</head>
+<body>
+  <main>
+    <h1>{{TITLE}}</h1>
+    <p class="where">{{LOCATION}}</p>
+    <table>
+      <thead><tr><th>Day</th><th>Hours</th></tr></thead>
+      <tbody>
+{{ROWS}}
+      </tbody>
+    </table>
+    <p class="updated">Built {{BUILT}} from commit {{COMMIT}}</p>
+  </main>
+</body>
+</html>
