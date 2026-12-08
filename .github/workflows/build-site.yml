@@ -1,0 +1,29 @@
+name: Build Site
+
+on:
+  workflow_call:
+    inputs:
+      base_url:
+        description: Address the site will be served from
+        required: true
+        type: string
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build
+        run: node scripts/build.mjs "${{ inputs.base_url }}"
+      - name: Check
+        run: node scripts/check.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+
+
+        
